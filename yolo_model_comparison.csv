@@ -1,0 +1,4 @@
+Model,Precision,Recall,F1 Score,mAP50,Training Time (s)
+yolov8n.pt,0.9881,0.9496,0.9685,0.978,465.23
+yolov8s.pt,0.9779,0.9389,0.958,0.977,1366.14
+yolov8m.pt,0.9669,0.9504,0.9586,0.9787,5716.06

@@ -1,0 +1,6 @@
+/dataset
+/runs
+/venv
+/dataset_split/images
+/dataset_split/labels
+/license_plates
